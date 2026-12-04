@@ -1,0 +1,1 @@
+add_executable(MyExec src/foo.cpp src/bar.cpp src/blub.cpp)
